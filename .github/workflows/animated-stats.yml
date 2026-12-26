@@ -1,0 +1,40 @@
+name: Update animated stats
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # daily, 06:47 IST
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/animated-stats.yml
+      - .github/scripts/generate-animated-stats.mjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-stats-${{ github.ref }}
+
+jobs:
+  stats:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate the images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/generate-animated-stats.mjs "$GITHUB_REPOSITORY_OWNER" assets/stats
+      - name: Commit the new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet && exit 0
+          git commit -m "Update animated stats"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

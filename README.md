@@ -1,6 +1,13 @@
 <h1 align="center">Sarvesh Pingale</h1>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/typing-dark.svg">
+    <img src="assets/stats/typing.svg" alt="AI Engineer, RAG &amp; LLM Apps, Full-Stack Developer, Open Source Contributor" width="480">
+  </picture>
+</p>
+
+<p align="center">
   <strong>Computer Engineering Student · AI &amp; Full-Stack Developer</strong><br>
   Building practical AI applications, reliable backend systems, and full-stack products.
 </p>
@@ -234,6 +241,20 @@ OOP · SDLC · Problem-solving · Communication
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg">
     <img src="profile-summary-card-output/github/2-most-commit-language.svg" alt="Most used languages by commits for sarv-tech" height="170">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
+    <img src="assets/stats/streak.svg" alt="Current streak, longest streak and total contributions for sarv-tech" width="586">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/trophies-dark.svg">
+    <img src="assets/stats/trophies.svg" alt="Trophies for sarv-tech, ranked bronze to platinum: commits, pull requests, open-source merges, issues, repositories and more" width="586">
   </picture>
 </p>
 
