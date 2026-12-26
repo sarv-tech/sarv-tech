@@ -1,0 +1,44 @@
+name: Update Pac-Man contribution game
+
+on:
+  schedule:
+    - cron: "47 0 * * *"   # daily, 06:17 IST
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/pacman.yml
+      - .github/scripts/generate-pacman.mjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pacman-${{ github.ref }}
+
+jobs:
+  pacman:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate the game
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir "$RUNNER_TEMP/pacman"
+          cp .github/scripts/generate-pacman.mjs "$RUNNER_TEMP/pacman/"
+          npm install --prefix "$RUNNER_TEMP/pacman" --ignore-scripts --no-audit --no-fund pacman-contribution-graph@5.5.2
+          node "$RUNNER_TEMP/pacman/generate-pacman.mjs" "$GITHUB_REPOSITORY_OWNER" assets/pacman
+      - name: Commit the new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pacman
+          git diff --cached --quiet && exit 0
+          git commit -m "Update Pac-Man contribution game"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

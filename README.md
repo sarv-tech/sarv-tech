@@ -13,6 +13,13 @@
   <a href="https://www.linkedin.com/in/sarvesh-pingale-8b9090299">LinkedIn</a> · <a href="mailto:pingalesarvesh5@gmail.com">Email</a> · <a href="https://github.com/search?q=author%3Asarv-tech+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged Pull Requests</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pacman/pacman-dark.svg">
+    <img src="assets/pacman/pacman.svg" alt="Animated Pac-Man game eating its way through sarv-tech's GitHub contribution graph while ghosts give chase" width="100%">
+  </picture>
+</p>
+
 ---
 
 ## About
