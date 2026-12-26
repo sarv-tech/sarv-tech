@@ -190,7 +190,7 @@ function renderStreak({ total, firstDate, current, longest }, theme) {
     <text x="${x}" y="146" class="detail">${detail}</text>
   </g>`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" role="img" aria-label="Current streak ${current.length} days, longest streak ${longest.length} days, ${total} total contributions">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" role="img" aria-label="Streaks in days: current ${current.length}, longest ${longest.length}. Total contributions: ${total}">
   <style>
     text { font-family: ${SANS}; }
     .number { font-size: 34px; font-weight: 700; fill: ${theme.text}; }
