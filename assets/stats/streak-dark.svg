@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" role="img" aria-label="Streaks in days: current 1, longest 13. Total contributions: 367">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
+    .number { font-size: 34px; font-weight: 700; fill: #e6edf3; }
+    .label { font-size: 15px; font-weight: 600; fill: #58a6ff; }
+    .detail { font-size: 12px; fill: #8b949e; }
+    .fade { animation: fade 0.7s ease-out both; }
+    .ring { stroke-dasharray: 21.3 276.5; animation: draw 1.4s ease-out 0.3s backwards; }
+    .flame { transform-origin: 345px 38px; animation: flicker 1.3s ease-in-out infinite alternate; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+    @keyframes draw { from { stroke-dasharray: 0 276.5; } }
+    @keyframes flicker { from { transform: scale(0.94, 0.9); } to { transform: scale(1.05, 1.12); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="689" height="199" rx="5" fill="#0d1117" stroke="#2e343b"/>
+  <path d="M230 40V160M460 40V160" stroke="#2e343b"/>
+  <g class="fade" style="animation-delay: 0.1s" text-anchor="middle">
+    <text x="115" y="88" class="number">367</text>
+    <text x="115" y="122" class="label">Total contributions</text>
+    <text x="115" y="146" class="detail">Since Jun 27, 2024</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.5s" text-anchor="middle">
+    <text x="575" y="88" class="number">13</text>
+    <text x="575" y="122" class="label">Longest streak</text>
+    <text x="575" y="146" class="detail">Jun 15 – Jun 27, 2026</text>
+  </g>
+  <circle cx="345" cy="78" r="44" fill="none" stroke="#21262d" stroke-width="6"/>
+  <circle class="ring" cx="345" cy="78" r="44" fill="none" stroke="#39d353" stroke-width="6" transform="rotate(-90 345 78)"/>
+  <circle cx="345" cy="32" r="15" fill="#0d1117"/>
+  <path class="flame" fill="#ff7b54" d="M346 16c1 6 9 10 9 18a10 10 0 0 1-20 0c0-4 2-7 4-9 0 3 1 5 3 6 0-6 1-11 4-15z"/>
+  <g class="fade" style="animation-delay: 0.3s" text-anchor="middle">
+    <text x="345" y="91" class="number">1</text>
+    <text x="345" y="150" class="label">Current streak</text>
+    <text x="345" y="172" class="detail">Dec 26, 2026</text>
+  </g>
+</svg>
