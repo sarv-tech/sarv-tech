@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" role="img" aria-label="Streaks in days: current 1, longest 13. Total contributions: 368">
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" role="img" aria-label="Streaks in days: current 2, longest 13. Total contributions: 371">
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
     .number { font-size: 34px; font-weight: 700; fill: #1f2328; }
     .label { font-size: 15px; font-weight: 600; fill: #0366d6; }
     .detail { font-size: 12px; fill: #59636e; }
     .fade { animation: fade 0.7s ease-out both; }
-    .ring { stroke-dasharray: 21.3 276.5; animation: draw 1.4s ease-out 0.3s backwards; }
+    .ring { stroke-dasharray: 42.5 276.5; animation: draw 1.4s ease-out 0.3s backwards; }
     .flame { transform-origin: 345px 38px; animation: flicker 1.3s ease-in-out infinite alternate; }
     @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
     @keyframes draw { from { stroke-dasharray: 0 276.5; } }
@@ -15,7 +15,7 @@
   <rect x="0.5" y="0.5" width="689" height="199" rx="5" fill="#ffffff" stroke="#d0d7de"/>
   <path d="M230 40V160M460 40V160" stroke="#d0d7de"/>
   <g class="fade" style="animation-delay: 0.1s" text-anchor="middle">
-    <text x="115" y="88" class="number">368</text>
+    <text x="115" y="88" class="number">371</text>
     <text x="115" y="122" class="label">Total contributions</text>
     <text x="115" y="146" class="detail">Since Jun 27, 2024</text>
   </g>
@@ -29,8 +29,8 @@
   <circle cx="345" cy="32" r="15" fill="#ffffff"/>
   <path class="flame" fill="#e5534b" d="M346 16c1 6 9 10 9 18a10 10 0 0 1-20 0c0-4 2-7 4-9 0 3 1 5 3 6 0-6 1-11 4-15z"/>
   <g class="fade" style="animation-delay: 0.3s" text-anchor="middle">
-    <text x="345" y="91" class="number">1</text>
+    <text x="345" y="91" class="number">2</text>
     <text x="345" y="150" class="label">Current streak</text>
-    <text x="345" y="172" class="detail">Dec 26, 2026</text>
+    <text x="345" y="172" class="detail">Dec 26 – Dec 27, 2026</text>
   </g>
 </svg>
