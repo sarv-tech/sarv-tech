@@ -2,7 +2,7 @@ name: Update animated stats
 
 on:
   schedule:
-    - cron: "17 1 * * *"   # daily, 06:47 IST
+    - cron: "37 * * * *"   # hourly
   workflow_dispatch:
   push:
     paths:
