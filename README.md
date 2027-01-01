@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <img src="https://views-counter.vercel.app/badge?pageId=sarv-tech&amp;label=Profile%20views&amp;leftColor=555555&amp;rightColor=0366d6" alt="Profile views counter">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pacman/pacman-dark.svg">
     <img src="assets/pacman/pacman.svg" alt="Animated Pac-Man game eating its way through sarv-tech's GitHub contribution graph while ghosts give chase" width="100%">
@@ -259,7 +263,7 @@ OOP · SDLC · Problem-solving · Communication
   </picture>
 </p>
 
-<p align="center"><sub>Cards are regenerated daily by a GitHub Action in this repo. Language share is by commits, not by skill level.</sub></p>
+<p align="center"><sub>Cards are regenerated hourly by a GitHub Action in this repo. Language share is by commits, not by skill level.</sub></p>
 
 ---
 
