@@ -208,6 +208,7 @@ Seven merged pull requests to community projects, most through GirlScript Summer
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn"><br>
 LLM APIs: Groq, Google Gemini, OpenAI · Techniques: RAG, fine-tuning, quantization, prompt engineering
