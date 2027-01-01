@@ -12,11 +12,17 @@ on:
 permissions:
   contents: write
 
+# Shared with animated-stats.yml, so the two never push at the same time.
+concurrency:
+  group: profile-stats-${{ github.ref }}
+
 jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest commit, even after waiting in the queue
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

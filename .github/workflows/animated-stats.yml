@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: animated-stats-${{ github.ref }}
+  group: profile-stats-${{ github.ref }}   # shared with profile-cards.yml
 
 jobs:
   stats:
